@@ -7,3 +7,4 @@ deep-translator>=1.11.0
 langdetect>=1.0.9
 regex>=2024.6.0
 WordCloud>=1.8.0
+seaborn>=0.12.0
