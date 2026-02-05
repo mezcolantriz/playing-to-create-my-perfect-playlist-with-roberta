@@ -1,0 +1,6 @@
+models/
+data/
+# Ignore these files
+*.csv
+*.index
+*.pkl

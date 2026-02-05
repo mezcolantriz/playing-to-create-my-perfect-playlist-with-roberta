@@ -1,0 +1,9 @@
+pandas>=2.0.0
+numpy>=1.24.0
+torch>=2.0.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+deep-translator>=1.11.0
+langdetect>=1.0.9
+regex>=2024.6.0
+WordCloud>=1.8.0
